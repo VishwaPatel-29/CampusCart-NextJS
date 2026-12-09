@@ -122,35 +122,6 @@ The technologies powering CampusCart:
 
 ---
 
-## 🖼️ Application Screenshots
-
-<div align="center">
-
-### 🏡 Home Page
-
-<!-- Add your screenshot here -->
-<!-- ![CampusCart Home](screenshots/home.png) -->
-
-*Your marketplace starts here.*
-
-### 🛒 Marketplace
-
-<!-- ![CampusCart Marketplace](screenshots/marketplace.png) -->
-
-*Discover products from your student community.*
-
-### 📦 Sell Products
-
-<!-- ![CampusCart Sell](screenshots/sell.png) -->
-
-*Give your unused products a new home.*
-
-</div>
-
-> 📸 Screenshots can be added later by placing image files inside a `screenshots/` folder.
-
----
-
 ## ⚙️ Getting Started
 
 Want to run CampusCart on your computer? Follow these steps!
